@@ -19,7 +19,8 @@
     "sourceMap": true,
     "noEmit": true,
     "types": ["react", "react-native"],
-    "moduleSuffixes": [".ios", ""]
+    "moduleSuffixes": [".ios", ""],
+    "paths": { "@goya24/react-native": ["./src/index.ts"] }
   },
   "include": ["src", "test", "example", "*.ts", "*.mjs"]
 }
