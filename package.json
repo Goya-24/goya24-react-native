@@ -1,7 +1,7 @@
 {
   "name": "@goya24/react-native",
   "version": "0.1.0",
-  "description": "The goya24 support messenger inside a React Native app: one component over react-native-webview, with a proven signed-in user and a close signal.",
+  "description": "The goya24 support messenger inside a React Native app: one component over react-native-webview, with a JWT-proven signed-in user and a close signal.",
   "license": "MIT",
   "author": "Goya24",
   "homepage": "https://github.com/Goya-24/goya24-react-native#readme",
